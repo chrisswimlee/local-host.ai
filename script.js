@@ -4,6 +4,14 @@ const canvas = document.getElementById("stars");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (canvas) {
+  const decorative = canvas.getAttribute("aria-hidden") === "true";
+  const animate = !reduceMotion && !decorative;
+
+  if (reduceMotion) {
+    canvas.tabIndex = -1;
+    canvas.setAttribute("aria-hidden", "true");
+    canvas.removeAttribute("aria-label");
+  }
   const ctx = canvas.getContext("2d");
   const TAU = Math.PI * 2;
 
@@ -80,7 +88,7 @@ if (canvas) {
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     buildField();
-    if (reduceMotion) draw(0);
+    if (!animate) draw(0);
   }
 
   function spawnRipple(x, y, strong) {
@@ -219,6 +227,7 @@ if (canvas) {
   canvas.addEventListener("pointercancel", endDrag);
 
   canvas.addEventListener("keydown", (event) => {
+    if (!animate) return;
     if (event.key === "ArrowLeft") {
       rotation -= 0.12;
       event.preventDefault();
@@ -238,7 +247,7 @@ if (canvas) {
   window.addEventListener("resize", resize);
   resize();
 
-  if (!reduceMotion) {
+  if (animate) {
     raf = requestAnimationFrame(tick);
     // ambient ripples, like something touching the surface
     const ambientMs = isSmallScreen() ? 5200 : 3400;
@@ -253,7 +262,7 @@ if (canvas) {
   }
 
   document.addEventListener("visibilitychange", () => {
-    if (reduceMotion) return;
+    if (!animate) return;
     if (document.hidden && raf) {
       cancelAnimationFrame(raf);
       raf = null;

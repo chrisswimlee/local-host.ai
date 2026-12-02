@@ -1,0 +1,5 @@
+Contact: mailto:support@local-host.ai
+Expires: 2027-10-18T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://local-host.ai/.well-known/security.txt
+Policy: https://github.com/chrisswimlee/connectingCaptions/blob/main/SECURITY.md

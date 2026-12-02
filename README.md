@@ -1,7 +1,7 @@
 # local-host.ai
 
-Software that stays on the Mac.
+Software that stays on the device.
 
-[Connecting Captions](https://local-host.ai/connectingCaptions) is live: on-device captions for a presentation, a bilingual room, or any conversation that needs a translation. Speech and translation run on the device. Voice stays on the machine unless you turn on a cloud speech model.
+[Connecting Captions](https://local-host.ai/connectingCaptions/) is live on iPhone, iPad, and Mac. Speech and translation run on the device. The test build is free, Listen is unlimited, and nothing is for sale. The direct Mac download and the work license are a separate app: [pricing](https://local-host.ai/connectingCaptions/pricing/).
 
-A local agent is next. It thinks on-device, remembers on disk, and runs skills you can open.
+Local Lattice is next. Agents think on-device, remember on disk, and run skills you can open.

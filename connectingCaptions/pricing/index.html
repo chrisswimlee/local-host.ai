@@ -6,7 +6,7 @@
     <title>Pricing · Connecting Captions</title>
     <meta
       name="description"
-      content="Connecting Captions pricing: the Mac download is free until the App Store app is available. iPhone and iPad will be a one-time unlock. Organizations add a work license."
+      content="The Mac zip is free, including at work. The App Store app will be free for 15 minutes a day, with one $9.99 unlock for iPhone, iPad, and Mac. A work license is $240 per Mac per year."
     />
     <meta name="author" content="Chris Swim Lee" />
     <link rel="author" href="https://chrisswimlee.com" />
@@ -21,7 +21,7 @@
     <meta property="og:image" content="https://local-host.ai/images/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Theater captions: Hello. and 안녕." />
+    <meta property="og:image:alt" content="Connecting Captions on iPhone: English spoken, Spanish shown." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pricing · Connecting Captions" />
     <meta
@@ -36,7 +36,7 @@
     <link rel="stylesheet" href="/fonts/fonts.css" />
     <link rel="stylesheet" href="/styles.css" />
     <style>
-      .page.doc.pricing { max-width: 56rem; }
+      .page.doc.pricing { max-width: 56rem; width: 100%; }
       .page.doc.pricing > * { min-width: 0; max-width: 100%; }
 
       .editions { display: grid; gap: 14px; margin-top: 4px; }
@@ -113,26 +113,28 @@
   </head>
   <body class="doc-page">
     <a class="skip" href="#content">Skip to content</a>
-    <canvas id="stars" tabindex="-1" role="img" aria-hidden="true"></canvas>
+    <header class="topbar">
+      <a class="ad-brand" href="/" aria-label="local-host.ai">
+        <span class="ad-dot" aria-hidden="true"></span>
+        <span>local-host.ai</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/connectingCaptions">Connecting Captions</a>
+        <a href="/connectingCaptions/support">Support</a>
+        <a href="/connectingCaptions/privacy">Privacy</a>
+        <a href="https://chrisswimlee.com" rel="author me">Chris Swim Lee</a>
+      </nav>
+    </header>
     <main id="content" class="page doc pricing">
-      <header class="mast">
-        <a class="brand brand-sm" href="/" aria-label="local-host.ai">
-          <img src="/logo.svg" alt="local-host.ai" width="141" height="141" />
-        </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="/">local-host.ai</a>
-          <a href="/connectingCaptions">Connecting Captions</a>
-          <a href="/connectingCaptions/pricing" aria-current="page">Pricing</a>
-          <a href="/connectingCaptions/license">For work</a>
-          <a href="https://chrisswimlee.com" rel="author me">Chris Swim Lee</a>
-        </nav>
-      </header>
 
       <p class="kicker">Connecting Captions</p>
       <h1>Pricing</h1>
       <p class="lead">
-        The Mac download is free until the App Store app is available. iPhone
-        and iPad will be a one-time unlock. Organizations add a named work license.
+        This page is the direct Mac download and the work license, not the test build.
+        The Mac zip is the full app, free until the App Store app is available, including at work.
+        The App Store app will be free for 15 minutes of Listen a day. One $9.99 unlock removes the limit on iPhone, iPad, and Mac, and it is not on sale yet.
+        On the Mac it is the microphone and the board. Overlay, loopback, and Whisper stay on the direct download.
+        A work license is optional paper: the organization’s name, an offline key, and someone who answers.
       </p>
       <div class="actions">
         <a class="btn btn-solid" href="https://github.com/chrisswimlee/connectingCaptions/releases/latest/download/Connecting-Captions.zip">Download the zip</a>
@@ -175,11 +177,11 @@
                 <p class="kicker">App Store</p>
                 <p class="status">Coming soon</p>
               </div>
-              <h3>iPhone and iPad</h3>
+              <h3>iPhone, iPad, and Mac</h3>
               <p class="price"><span class="amt">Free</span><span class="unit">to download</span></p>
-              <p class="desc">The first Listen runs until you tap Stop, with translation. Then unlock iPhone and iPad.</p>
+              <p class="desc">Listen is free for 15 minutes a day on each device, with translation. One unlock removes the limit on every iPhone, iPad, and Mac on your Apple Account.</p>
               <ul class="rows">
-                <li><span>iPhone and iPad unlock</span><b>$9.99 once</b></li>
+                <li><span>Unlock for iPhone, iPad, and Mac</span><b>$9.99 once</b></li>
               </ul>
             </div>
             <div>
@@ -187,8 +189,9 @@
                 <li>Live captions on iPhone and iPad</li>
                 <li>A keyboard that types the latest caption line where you’re writing</li>
                 <li>Apple Speech and Apple Translation</li>
+                <li>Share captions with people nearby, in their own language</li>
               </ul>
-              <p class="fine">The Mac App Store app is the same $9.99 unlock: the microphone and the board. Overlay, loopback, and Whisper stay on the direct download.</p>
+              <p class="fine">On the Mac App Store, the same unlock covers the microphone and the board. Overlay, loopback, and Whisper stay on the direct download.</p>
             </div>
           </article>
 
@@ -200,7 +203,7 @@
               </div>
               <h3>For schools and companies</h3>
               <p class="price"><span class="amt">$240</span><span class="unit">per Mac per year</span></p>
-              <p class="desc">$120 per Mac for schools. Five Macs minimum, so from $1,200 a year, or $600 for a school. Needed for any Mac an organization owns.</p>
+              <p class="desc">$120 per Mac for schools. Five Macs minimum, so from $1,200 a year, or $600 for a school. Optional. The GPLv3 download still runs without it.</p>
               <ul class="rows">
                 <li><span>Written SLA</span><b>$3,000 per organization per year</b></li>
                 <li><span>MDM / Jamf pkg</span><b>$2,500 once</b></li>
@@ -229,8 +232,8 @@
             <thead>
               <tr>
                 <th scope="col"><span class="visually-hidden">Feature</span></th>
-                <th scope="col">iPhone and iPad<small>$9.99 once</small></th>
-                <th scope="col">Mac App Store<small>$9.99 once</small></th>
+                <th scope="col">iPhone and iPad<small>One $9.99 unlock</small></th>
+                <th scope="col">Mac App Store<small>Same unlock</small></th>
                 <th scope="col" class="hl">Direct download<small>Free for now</small></th>
                 <th scope="col">Work license<small>$240 per Mac per year</small></th>
               </tr>
@@ -251,8 +254,8 @@
               <tr class="group"><th scope="rowgroup" colspan="5">License</th></tr>
               <tr><th scope="row">Devices</th><td>iPhone and iPad</td><td>Mac</td><td class="hl">Your Macs</td><td>Per Mac, 5 minimum</td></tr>
               <tr><th scope="row">Schools</th><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td class="hl"><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td>$120 per Mac per year</td></tr>
-              <tr><th scope="row">Try before you buy</th><td>One full session</td><td>One full session</td><td class="hl">Free until the App Store app</td><td>Ask for a quote</td></tr>
-              <tr><th scope="row">You pay</th><td>Once</td><td>Once</td><td class="hl">Nothing yet</td><td>Every year</td></tr>
+              <tr><th scope="row">Try before you buy</th><td>15 minutes a day</td><td>15 minutes a day</td><td class="hl">Free until the App Store app</td><td>Ask for a quote</td></tr>
+              <tr><th scope="row">You pay</th><td colspan="2">Once, for both</td><td class="hl">Nothing yet</td><td>Every year</td></tr>
               <tr><th scope="row">Licensed to your organization</th><td><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td><td class="hl"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td><td><span class="y" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Written SLA</th><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td class="hl"><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td>$3,000 per organization per year</td></tr>
               <tr><th scope="row">MDM / Jamf pkg</th><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td class="hl"><span aria-hidden="true">–</span><span class="visually-hidden">Not available</span></td><td>$2,500 once</td></tr>
@@ -302,7 +305,7 @@
         <dl class="faq">
           <div>
             <dt>Which license do I need?</dt>
-            <dd>The Mac download is free until the App Store app is available. Any Mac a school, company, or other organization owns can add a work license.</dd>
+            <dd>The GPLv3 download is free for everyone, work use included, and it does not ask for a key. A work license is the named key and the paper for procurement: $240 per Mac per year, $120 for schools, five Macs minimum.</dd>
           </div>
           <div>
             <dt>How many Macs does the free download cover?</dt>
@@ -310,7 +313,7 @@
           </div>
           <div>
             <dt>What does the free download include?</dt>
-            <dd>The full Mac app, until the App Store version is available. App Store unlocks, once they are on sale, stay unlocked on the devices that use your Apple Account.</dd>
+            <dd>The full Mac app, until the App Store version is available. The App Store unlock, once it is on sale, stays unlocked on every device that uses your Apple Account.</dd>
           </div>
           <div>
             <dt>Does Listen ask for a key?</dt>
@@ -318,11 +321,11 @@
           </div>
           <div>
             <dt>Does my voice leave the Mac?</dt>
-            <dd>No, unless someone turns on a cloud speech model. Speech and translation run on the device.</dd>
+            <dd>No. Speech and translation run on the Mac. A cloud speech model is off, and turning it on opens a route out.</dd>
           </div>
           <div>
             <dt>When does the Mac app stop being free?</dt>
-            <dd>When the App Store app is available. Until then, download the zip and press Listen.</dd>
+            <dd>The zip stays free until the App Store app is available. That unlock is $9.99 and covers the microphone and the board. Overlay, loopback, and Whisper stay on the direct download. The same unlock covers iPhone and iPad. It is not on sale yet.</dd>
           </div>
         </dl>
         <p class="fine" style="margin-top: 22px;">
@@ -342,27 +345,6 @@
         <a href="https://chrisswimlee.com" rel="author me">Chris Swim Lee</a>
       </footer>
     </main>
-    <script src="/script.js"></script>
-    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-    <script>
-      // Paddle checkout for the $49 personal key. The token is a public client-side token.
-      // During Show HN week set LAUNCH_DISCOUNT_CODE to the Paddle code (e.g. "SHOWHN"); leave "" after.
-      (function () {
-        var PADDLE_TOKEN = "live_619235d740d7c6a15b1fd7df8ed";
-        var PERSONAL_PRICE_ID = "pri_01m5vhcet3gp2wxbdz61p4awm4";
-        var LAUNCH_DISCOUNT_CODE = "";
-        try { if (window.Paddle) window.Paddle.Initialize({ token: PADDLE_TOKEN }); } catch (e) {}
-        document.querySelectorAll("[data-paddle-buy]").forEach(function (link) {
-          link.addEventListener("click", function (event) {
-            if (!window.Paddle || !window.Paddle.Checkout) return;
-            event.preventDefault();
-            var options = { items: [{ priceId: PERSONAL_PRICE_ID, quantity: 1 }] };
-            if (LAUNCH_DISCOUNT_CODE) options.discountCode = LAUNCH_DISCOUNT_CODE;
-            window.Paddle.Checkout.open(options);
-          });
-        });
-      })();
-    </script>
     <script>
       (function () {
         var $ = function (id) { return document.getElementById(id); };

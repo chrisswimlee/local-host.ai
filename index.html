@@ -3,136 +3,168 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>On-Device Live Captions &amp; Translation for Mac · local-host</title>
+    <title>Connecting Captions · It stays here</title>
     <meta
       name="description"
-      content="Software that stays on the Mac. Connecting Captions is live: on-device captions for a presentation, a bilingual room, or any conversation that needs a translation."
+      content="Live captions and translation on iPhone, iPad, and Mac. Nothing leaves the device. Free while it is in testing."
     />
     <meta name="author" content="Chris Swim Lee" />
     <link rel="author" href="https://chrisswimlee.com" />
-    <meta property="og:title" content="On-Device Live Captions &amp; Translation for Mac · local-host" />
+    <meta property="og:title" content="Connecting Captions · It stays here" />
     <meta
       property="og:description"
-      content="Software that stays on the Mac. Connecting Captions is live: on-device captions. Voice stays on the machine unless you turn on a cloud speech model."
+      content="Live captions and translation on iPhone, iPad, and Mac. Nothing leaves the device. Free while it is in testing."
     />
+    <link rel="canonical" href="https://local-host.ai/" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://local-host.ai" />
-    <meta property="og:image" content="https://local-host.ai/images/logo-padded.png" />
+    <meta property="og:url" content="https://local-host.ai/" />
+    <meta property="og:image" content="https://local-host.ai/images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Connecting Captions on iPhone: English spoken, Spanish shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Connecting Captions · It stays here" />
+    <meta
+      name="twitter:description"
+      content="Live captions and translation on iPhone, iPad, and Mac. Nothing leaves the device. Free while it is in testing."
+    />
+    <meta name="twitter:image" content="https://local-host.ai/images/og.jpg" />
     <meta name="theme-color" content="#03120c" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="./favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>
-    <canvas
-      id="stars"
-      tabindex="0"
-      role="img"
-      aria-label="Interactive star field. Drag or use arrow keys to rotate, click to make ripples."
-    ></canvas>
-    <div class="page">
-      <a class="brand" href="/" aria-label="local-host.ai">
-        <img src="./logo.svg" alt="local-host.ai" width="141" height="141" />
+  <body class="home">
+    <a class="skip" href="#download">Skip to Connecting Captions</a>
+    <header class="topbar">
+      <a class="ad-brand" href="/">
+        <span class="ad-dot" aria-hidden="true"></span>
+        <span>local-host.ai</span>
       </a>
-      <p class="kicker">Software that stays on the Mac</p>
-      <h1>Connecting Captions</h1>
-      <p class="lead">
-        Live captions for a presentation, a bilingual room, or any conversation
-        that needs a translation. Each sentence appears when it is ready.
-        Speech and translation run on the device. Voice stays on the machine
-        unless you turn on a cloud speech model.
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/connectingCaptions">Connecting Captions</a>
+        <a href="/connectingCaptions/support">Support</a>
+        <a href="/connectingCaptions/privacy">Privacy</a>
+        <a href="https://chrisswimlee.com" rel="author me">Chris Swim Lee</a>
+      </nav>
+    </header>
+    <main id="content" class="shell">
+      <section class="hero">
+        <p class="kicker">The air gap</p>
+        <h1>It stays here.</h1>
+        <ul class="flat-rules">
+          <li>On your device.</li>
+          <li>Nothing leaves.</li>
+          <li>Not priced per request.</li>
+        </ul>
+        <p class="lead">Live captions and translation, on the device. Free while it is in testing.</p>
+        <div id="download" class="actions">
+          <a class="btn btn-solid" href="/connectingCaptions">Connecting Captions</a>
+          <a class="btn" href="mailto:support@local-host.ai?subject=Connecting%20Captions%20test">Email for the test</a>
+        </div>
+        <p class="gate-meta">iPhone · iPad · Mac</p>
+        <div class="phone-row">
+          <figure>
+            <img
+              src="./images/iphone-board.jpg"
+              alt="Connecting Captions on iPhone. English is spoken and Spanish is shown, with the original line under each sentence."
+              width="736"
+              height="1600"
+            />
+          </figure>
+          <figure>
+            <img
+              src="./images/iphone-face.jpg"
+              alt="Face to face on iPhone. The far half is turned toward the other person. The near half says Your turn."
+              width="736"
+              height="1600"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="rooms" aria-label="Where it sits">
+        <p class="kicker">Where it sits</p>
+        <div class="rooms-grid">
+          <article>
+            <h2>A room</h2>
+            <p>Large type fills the screen. A connected TV or projector shows the captions alone. The controls stay on the iPhone or iPad.</p>
+          </article>
+          <article>
+            <h2>A table</h2>
+            <p>Face to face splits the screen. One half turns toward the other person. Each side keeps its language. Tap to hand over the microphone.</p>
+          </article>
+          <article>
+            <h2>The last line</h2>
+            <p>The keyboard inserts the latest caption where you are writing. It cannot use the microphone. On iPhone and iPad, leaving the app stops Listen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="facts" aria-labelledby="facts-title">
+        <h2 id="facts-title">The label</h2>
+        <dl>
+          <div>
+            <dt>On the device</dt>
+            <dd>Speech and translation stay on this iPhone, iPad, or Mac.</dd>
+          </div>
+          <div>
+            <dt>Speech</dt>
+            <dd>Apple Speech, on this device.</dd>
+          </div>
+          <div>
+            <dt>Translation</dt>
+            <dd>Apple Translation, on this device.</dd>
+          </div>
+          <div>
+            <dt>A cloud model</dt>
+            <dd>This app does not have one.</dd>
+          </div>
+          <div>
+            <dt>How you pay</dt>
+            <dd>Free while it is in testing. Nothing is for sale.</dd>
+          </div>
+          <div>
+            <dt>Mac</dt>
+            <dd>The same app. The microphone and the board. macOS 26 or later.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="close">
+        <p>Free while it is in testing.</p>
+        <a class="btn btn-solid" href="mailto:support@local-host.ai?subject=Connecting%20Captions%20test">Email for the test</a>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <p>
+        <a href="/connectingCaptions">Connecting Captions</a>
+        ·
+        <a href="/connectingCaptions/support">Support</a>
+        ·
+        <a href="/connectingCaptions/privacy">Privacy</a>
+        ·
+        <a href="/connectingCaptions/pricing">Direct download</a>
+        ·
+        <a href="/connectingCaptions/license">For work</a>
       </p>
-      <p class="langs">Arabic · Chinese · Danish · Dutch · English · Finnish · French · German · Hebrew · Hindi · Indonesian · Italian · Japanese · Korean · Malay · Norwegian · Polish · Portuguese · Russian · Spanish · Swedish · Thai · Turkish · Ukrainian · Vietnamese</p>
-      <div class="actions">
-        <a class="btn btn-solid" href="https://github.com/chrisswimlee/connectingCaptions/releases/latest/download/Connecting-Captions.zip">Download Connecting Captions</a>
-        <a class="btn" href="/connectingCaptions">Product page</a>
-        <a class="btn" href="/connectingCaptions/license">For work</a>
-      </div>
-      <p class="byline">
-        By
+      <p>
+        A project from
+        <a href="/">local-host.ai</a>
+        by
         <a href="https://chrisswimlee.com" rel="author me">Chris Swim Lee</a>
       </p>
+    </footer>
 
-      <section class="project story" aria-labelledby="story-title">
-        <p class="kicker">The philosophy</p>
-        <h2 id="story-title">A way of building software</h2>
-
-        <div class="story-tabs" role="tablist" aria-label="The local-host philosophy">
-          <button class="btn story-tab" type="button" role="tab" id="tab-why" aria-controls="panel-why" aria-selected="true">Why</button>
-          <button class="btn story-tab" type="button" role="tab" id="tab-how" aria-controls="panel-how" aria-selected="false" tabindex="-1">How</button>
-          <button class="btn story-tab" type="button" role="tab" id="tab-what" aria-controls="panel-what" aria-selected="false" tabindex="-1">What</button>
-        </div>
-
-        <div class="story-panel" role="tabpanel" id="panel-why" aria-labelledby="tab-why" tabindex="0">
-          <p>
-            Localhost is the name a computer uses for itself. Anything running
-            there stays on your machine.
-          </p>
-          <p>
-            I think AI is heading toward per-request pricing for everything, at
-            prices most people won't keep paying. I'd rather the software run on
-            the computer you already own.
-          </p>
-        </div>
-
-        <div class="story-panel" role="tabpanel" id="panel-how" aria-labelledby="tab-how" tabindex="0" hidden>
-          <p>
-            The AI makes one small decision at a time, and ordinary code handles
-            everything around it. A small decision is easy to check, and checked
-            decisions add up to a system that behaves the same way every time.
-          </p>
-          <div class="chain" data-chain>
-            <ol class="chain-steps" aria-label="Example: one caption as small decisions">
-              <li class="chain-step"><span>Is this a full sentence?</span><span class="chain-a">yes</span></li>
-              <li class="chain-step"><span>Which language is it?</span><span class="chain-a">Korean</span></li>
-              <li class="chain-step"><span>Translate into?</span><span class="chain-a">English</span></li>
-              <li class="chain-step"><span>Show it now?</span><span class="chain-a">yes</span></li>
-            </ol>
-            <div class="chain-foot">
-              <p class="chain-stats" aria-live="polite">
-                Example: one caption, <span data-chain-count>0</span> of 4 checked
-              </p>
-              <button class="btn" type="button" data-chain-run>Run</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="story-panel" role="tabpanel" id="panel-what" aria-labelledby="tab-what" tabindex="0" hidden>
-          <p>
-            local-host is how I build things, not only the name on them. Every
-            project here follows the same rules:
-          </p>
-          <ul class="story-rules">
-            <li>It runs on your computer.</li>
-            <li>You own it, and nothing is metered.</li>
-            <li>The AI only makes decisions small enough to check.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="project" aria-labelledby="agent-title">
-        <p class="kicker">Still coming</p>
-        <h2 id="agent-title">A local agent</h2>
-        <p>
-          Connecting Captions is the first release. Next is an agent that
-          thinks on-device, remembers on disk, and runs skills you can open.
-        </p>
-      </section>
-    </div>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "local-host.ai",
-        "url": "https://local-host.ai",
-        "description": "Software that stays on the Mac. Connecting Captions is live: on-device captions for a presentation, a bilingual room, or any conversation that needs a translation.",
+        "url": "https://local-host.ai/",
+        "description": "Live captions and translation on iPhone, iPad, and Mac. Nothing leaves the device. Free while it is in testing.",
         "author": {
           "@type": "Person",
           "name": "Chris Swim Lee",
@@ -140,7 +172,5 @@
         }
       }
     </script>
-    <script src="./script.js"></script>
-    <script src="./story.js"></script>
   </body>
 </html>

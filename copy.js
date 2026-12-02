@@ -3,14 +3,31 @@ document.addEventListener("click", async (event) => {
   const btn = target?.closest("button[data-copy]");
   const value = btn?.dataset.copy;
   if (!btn || !value) return;
+
+  let status = document.getElementById("copy-status");
+  if (!status) {
+    status = document.createElement("p");
+    status.id = "copy-status";
+    status.className = "visually-hidden";
+    status.setAttribute("role", "status");
+    status.setAttribute("aria-live", "polite");
+    document.body.appendChild(status);
+  }
+
+  const prior = btn.textContent;
+  const restore = (label) => {
+    window.setTimeout(() => {
+      btn.textContent = prior;
+      status.textContent = "";
+    }, 1400);
+    btn.textContent = label;
+    status.textContent = label;
+  };
+
   try {
     await navigator.clipboard.writeText(value);
-    const prior = btn.textContent;
-    btn.textContent = "Copied";
-    setTimeout(() => {
-      btn.textContent = prior;
-    }, 1400);
+    restore("Copied");
   } catch {
-    btn.textContent = "Copy failed";
+    restore("Copy failed");
   }
 });
